@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my phone</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- link icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="my-phone">
+      <div class="head">
+        <div class="head-center"></div>
+        <div class="head-between">
+          <div class="head-right">
+            <marquee scrollamount="2" direction=""> StaySafe - Smart </marquee>
+          </div>
+          <div class="head-left">
+            <i class="fa-solid fa-signal"></i>
+            <p>4G</p>
+            <i class="fa-solid fa-battery-full"></i>
+          </div>
+        </div>
+      </div>
+      <div class="btn">
+        <div class="btn-right"><button title="off"></button></div>
+        <div class="btn-left">
+          <button title="mute"></button>
+          <button title="increase volumn"></button>
+          <button title="descrease volumn"></button>
+        </div>
+      </div>
+      <div class="display">
+        <article id="time">
+          <div class="date">
+            <!-- currently date -->
+          </div>
+          <div class="clock">
+            <span class="hh">00</span>
+            <span class="">:</span>
+            <span class="mn">00</span>
+            <span class="unit"></span>
+          </div>
+        </article>
+        <article class="icons">
+          <img src="torch.png" alt="" />
+          <img src="camera.png" alt="" />
+        </article>
+        <article class="appWrapper">
+          <div class="app " title="Calculator">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+        </article>
+        <article class="Show-app">
+          <div id="calculator" class="">
+            <input type="text" id="input"/>
+            <div class="keys">
+              <button class="key-head">C</button>
+              <button class="key-head">+/-</button>
+              <button class="key-head">%</button>
+              <button class="oparator">/</button>
+              <!-- ------------ -->
+              <button>7</button>
+              <button>8</button>
+              <button>9</button>
+              <button class="oparator">*</button>
+              <!-- ------------ -->
+              <button>4</button>
+              <button>5</button>
+              <button>6</button>
+              <button class="oparator">-</button>
+              <!-- ------------ -->
+              <button>1</button>
+              <button>2</button>
+              <button>3</button>
+              <button class="oparator">+</button>
+              <!-- ------------ -->
+              <button class="zero">0</button>
+              <button>.</button>
+              <button class="oparator">=</button>
+          </div>
+        </article>
+      </div>
+      <div class="foot">
+        <h6>Swipe up to unlock</h6>
+        <div class=""></div>
+      </div>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
